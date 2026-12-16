@@ -5,223 +5,211 @@ date: 2026-12-16
 lang: en
 ---
 
-> From 106 items, 9 important content pieces were selected
+> From 104 items, 9 important content pieces were selected
 
 ---
 
-1. [Beal&\#x27;s Conjecture Solved](#item-1) ⭐️ 9.0/10
-2. [Baidu AI Cloud&\#x27;s AI Agent Breakthrough](#item-2) ⭐️ 9.0/10
-3. [OpenAI proposes U.S. AI regulation](#item-3) ⭐️ 9.0/10
-4. [Baidu AI Cloud Launches Dynamic Interface Tech](#item-4) ⭐️ 9.0/10
-5. [Next-gen AI models lead tech innovation](#item-5) ⭐️ 9.0/10
-6. [Researcher releases iOS zero-day after no response from Apple](#item-6) ⭐️ 8.0/10
-7. [OpenPilot 1.0 Release](#item-7) ⭐️ 8.0/10
-8. [Google Launches Gemini Decision 2 AI Model](#item-8) ⭐️ 8.0/10
-9. [Fibmalloc: New Fastest General-Purpose Memory Allocator](#item-9) ⭐️ 8.0/10
+1. [Researcher releases iOS zero-day after no response from Apple](#item-1) ⭐️ 9.0/10
+2. [TV Firmware Mentions Testing Org, Raises Cheating Concerns](#item-2) ⭐️ 8.0/10
+3. [OpenPilot 1.0 Release](#item-3) ⭐️ 8.0/10
+4. [Subexponential Time for Elliptic Curve Discrete Logarithms](#item-4) ⭐️ 8.0/10
+5. [Hospital closures reduce mortality by redirecting patients](#item-5) ⭐️ 8.0/10
+6. [Huawei&\#x27;s AI Native Vision Reshapes Telecom Infrastructure](#item-6) ⭐️ 8.0/10
+7. [Tsinghua professor proposes &\#x27;agile governance&\#x27; for AI risks](#item-7) ⭐️ 8.0/10
+8. [EU considers banning AI in personnel decisions](#item-8) ⭐️ 8.0/10
+9. [U.S. States Sue AI Giants Over High-Risk Model Development](#item-9) ⭐️ 8.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Beal&\#x27;s Conjecture Solved](https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf) ⭐️ 9.0/10
+## [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) ⭐️ 9.0/10
 
-OpenAI has claimed to have solved Beal&\#x27;s Conjecture, a significant problem in number theory, with a proof published on December 14, 2026. This breakthrough is significant as Beal&\#x27;s Conjecture has been an open problem in mathematics for over 30 years, and its resolution could have far-reaching implications for number theory and related fields. The proof involves a novel approach using an approximate &\#x27;derivative on integers&\#x27; and &\#x27;disc height&\#x27; concepts, which were previously explored by Alpöge for similar applications.
+A researcher has released an iOS zero-day vulnerability after receiving no response from Apple, demonstrating a significant security breach. This release highlights the potential for severe security risks when software vendors fail to address critical vulnerabilities promptly, impacting millions of users. The vulnerability allows apps to access data from other apps or system apps like Apple Photos without any permissions or entitlements, bypassing security measures such as lockdown mode.
 
-hackernews · bananaflag · Dec 15, 08:37 · [Discussion](https://news.ycombinator.com/item?id=50902382)
+hackernews · edent · Dec 15, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50906571)
 
-**Background**: Beal&\#x27;s Conjecture, formulated in 1993, generalizes Fermat&\#x27;s Last Theorem by stating that if A^x + B^y = C^z for positive integers A, B, C, x, y, z &gt; 2, then A, B, and C must share a common prime factor. It has been a major challenge in number theory.
+**Background**: A zero-day vulnerability is a software flaw exploited before the vendor can issue a patch, posing a significant threat as it is unknown to the vendor and users. iOS security relies on sandboxing and encryption, but vulnerabilities can still bypass these measures.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Beal_conjecture">Beal conjecture</a></li>
-<li><a href="https://vibemathlab.com/guide/what-is-beals-conjecture">What is Beal&#x27;s conjecture? How OpenAI&#x27;s claimed proof works</a></li>
+<li><a href="https://www.obrela.com/blog/what-is-a-zero-day-vulnerability-meaning-examples/">Understanding Zero - Day Vulnerabilities and Attacks - Obrela</a></li>
+<li>iOS Platform Overview - OWASP Mobile Application Security</li>
 
 </ul>
 </details>
 
-**Discussion**: Community comments highlight the significance of the proof, compare it to Fermat&\#x27;s Last Theorem, and discuss the potential impact on science and future mathematical research.
+**Discussion**: Community comments express mixed views, with some supporting the researcher&\#x27;s action for transparency and others criticizing Apple for slow response. Technical discussions focus on the vulnerability&\#x27;s impact and potential mitigation strategies.
 
-**Tags**: `#number theory`, `#mathematics`, `#Beal&\#x27;s Conjecture`, `#proof`, `#mathematical research`
+**Tags**: `#iOS security`, `#zero-day vulnerability`, `#Apple`, `#bug bounty`, `#cybersecurity`
 
 ---
 
 <a id="item-2"></a>
-## [Baidu AI Cloud&\#x27;s AI Agent Breakthrough](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qeENUbHh1bzh1RW9kZnd0bVZHTWZFd0o2dnRwOUc0c3pfNTZ6MExvV01QNVBXWnQ1N0lGbjgzM3lTVmVTME9YLUs5SW5XYnRpWmlISFRzUno0VVU?oc=5) ⭐️ 9.0/10
+## [TV Firmware Mentions Testing Org, Raises Cheating Concerns](https://www.youtube.com/watch?v=1Lka-hNXP74) ⭐️ 8.0/10
 
-Baidu AI Cloud has announced a major breakthrough in AI Agent technology, transitioning from traditional programming to autonomous evolution. This shift is significant as it marks a major step towards more intelligent and adaptable AI systems, potentially revolutionizing how AI is developed and deployed. The new approach allows AI Agents to evolve autonomously, reducing the need for manual programming and enabling more dynamic and responsive systems.
+A TV firmware was discovered to mention a testing organization&\#x27;s name, suggesting potential manipulation during testing procedures. This discovery is significant as it questions the integrity of TV testing standards and could impact consumer trust in product reviews and benchmarks. The firmware in question references RTINGS in its code, indicating possible attempts to influence test results, though the full implications are still under review.
 
-google\_news · Baidu AI Cloud · Dec 15, 19:46
+hackernews · zdw · Dec 16, 00:26 · [Discussion](https://news.ycombinator.com/item?id=50912948)
 
-**Background**: AI Agent technology involves autonomous software systems that use AI to reason, plan, and adapt. Traditionally, these systems required extensive manual programming, but recent advancements aim to make them more self-evolving.
+**Background**: TV firmware updates often include software enhancements and bug fixes, and it&\#x27;s not uncommon for manufacturers to develop custom testing routines for product validation.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.automationanywhere.com/rpa/agentic-ai">What is Agentic AI? Key Benefits &amp; Features</a></li>
-<li><a href="https://readray.ai/en/notes/ai-agent-20260813/ai-agents-swami-sivasubramanian-ted">Everything You Need to Know About AI Agents</a></li>
+<li><a href="https://grokipedia.com/page/TV_Firmware_Update">TV Firmware Update</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#Machine Learning`, `#Autonomous Systems`, `#Technology Evolution`, `#Baidu AI Cloud`
+**Discussion**: Community comments express mixed views on whether this constitutes fraud or if it&\#x27;s within manufacturers&\#x27; technical allowances, with some suggesting the tests themselves may be flawed.
+
+**Tags**: `#TV firmware`, `#testing manipulation`, `#consumer electronics`, `#fraud in testing`, `#firmware updates`
 
 ---
 
 <a id="item-3"></a>
-## [OpenAI proposes U.S. AI regulation](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxQjFBRWNTVVFrc3RwM2JXY3B4SWsyNlNqRE1HSFdYNExwaWhjdDczYndIQmNsSkZCdHNXUDMteTBOMGc2VUl4RQ?oc=5) ⭐️ 9.0/10
+## [OpenPilot 1.0 Release](https://blog.comma.ai/openpilot1.0/) ⭐️ 8.0/10
 
-OpenAI has proposed the establishment of a federal regulatory agency in the U.S., requiring the most powerful AI systems to pass &\#x27;safety checkpoints&\#x27; before upgrades. This proposal is significant as it could set a precedent for AI regulation globally, impacting how AI systems are developed and deployed. The &\#x27;safety checkpoints&\#x27; would involve rigorous testing and oversight to ensure AI systems are safe and do not pose risks to society.
+OpenPilot 1.0, a major release in autonomous driving technology, has been launched by comma.ai, marking a significant milestone in the field. This release is significant as it advances the capabilities of semi-automated driving systems, impacting both the industry and end-users who rely on such technologies for daily commutes. OpenPilot 1.0 supports over 325 car models and has been used by over 30,000 users, accumulating over 402 million miles of driving data.
 
-google\_news · 财联社 · Dec 15, 14:42
+hackernews · aghuang · Dec 15, 19:14 · [Discussion](https://news.ycombinator.com/item?id=50909348)
 
-**Background**: AI regulation is becoming increasingly important as AI systems become more powerful and capable, raising concerns about their potential misuse or unintended consequences.
+**Background**: OpenPilot is an open-source, semi-automated driving software developed by comma.ai, which integrates with aftermarket hardware to enhance vehicle safety and efficiency.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://zh.wikipedia.org/zh-hans/%E7%BE%8E%E5%9C%8B%E8%81%AF%E9%82%A6%E6%A9%9F%E6%A7%8B%E5%88%97%E8%A1%A8">美国联邦机构列表 - 维基百科，自由的百科全书</a></li>
-<li><a href="https://zh.wikipedia.org/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%89%E5%85%A8">人工智能安全 - 维基百科，自由的百科全书</a></li>
-<li><a href="https://www.53ai.com/AIWiki/checkpoint-constraints.html">检查点约束 - AI百科 - 53AI-AI知识库|企业AI知识库|大模型知识库|前...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Openpilot">Openpilot</a></li>
+<li><a href="https://grokipedia.com/page/Openpilot">openpilot</a></li>
+<li><a href="https://atriom.uk/autonomous-driving-technology/">autonomous driving technology : Powerful Future Roads</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI regulation`, `#OpenAI`, `#U.S. policy`, `#AI safety`, `#federal government`
+**Discussion**: Community discussions highlight concerns about safety, the need for more training data, and the impact of advanced driver assistance systems on public infrastructure.
+
+**Tags**: `#autonomous driving`, `#OpenPilot`, `#self-driving`, `#technology release`, `#community engagement`
 
 ---
 
 <a id="item-4"></a>
-## [Baidu AI Cloud Launches Dynamic Interface Tech](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GVGxQdENZQ1lWaEZmVXY3b0tkS1lXRUNnSHVOcUhWbEQteDl4aUlJdWRDMXE1UEVOUzctZU1raWJpT3RDLUNTNzByeV9FcTFON1RtVlNES3ZfYzg?oc=5) ⭐️ 9.0/10
+## [Subexponential Time for Elliptic Curve Discrete Logarithms](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) ⭐️ 8.0/10
 
-Baidu AI Cloud has fully opened its dynamic interface generation technology, enabling developers to create interactive AI interfaces more efficiently. This launch marks a significant advancement in AI and user interaction, potentially revolutionizing software development by offering more responsive and personalized user experiences. The technology leverages AI to dynamically generate interfaces in real-time, though it may have limitations in complex scenarios or require high computational resources.
+A new paper proposes a subexponential time complexity for elliptic curve discrete logarithms, which is a significant breakthrough in cryptography. This advancement could impact the security of cryptographic systems that rely on elliptic curve discrete logarithms, potentially requiring updates to existing protocols. The paper&\#x27;s complexity bound is L\[1/2, c=sqrt\(12\)\], indicating a subexponential growth rate, though it does not yet predict a practical crossover for real-world applications.
 
-google\_news · Baidu AI Cloud · Dec 15, 14:01
+hackernews · vedanshbhartia · Dec 16, 03:48 · [Discussion](https://news.ycombinator.com/item?id=50914594)
 
-**Background**: Dynamic interface generation is a cutting-edge field that uses AI to create interfaces that adapt to user behavior, offering a more seamless and intuitive interaction compared to static designs.
+**Background**: Elliptic curve discrete logarithms \(ECDLP\) are a fundamental problem in cryptography, with solutions forming the basis for many secure communication protocols.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://arxiv.org/abs/2412.14521">[2412.14521] Dynamic User Interface Generation for Enhanced ... Generative UI: Building Dynamic Interfaces with AI - The UX Shop Dynamic‑junction triboelectric nanogenerators: Underlying ... Dynamic User Interface Generation for Enhanced Human-Computer ...</a></li>
-<li><a href="https://cloud.baidu.com/en">Baidu AI Cloud -Infinite Possibilities</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography">Elliptic - curve cryptography - Wikipedia</a></li>
+<li><a href="https://livebook.manning.com/learn/concepts/elliptic-curve-discrete-logarithm-problem--math-concept">Elliptic - curve discrete logarithm problem: explained in 3 Manning...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#Dynamic Interface Generation`, `#Baidu AI Cloud`, `#Technology`, `#User Interaction`
+**Discussion**: The community is engaged in discussions about the paper&\#x27;s credibility, potential impacts on cryptography, and the significance of the subexponential complexity.
+
+**Tags**: `#cryptography`, `#elliptic-curves`, `#discrete-logarithm`, `#subexponential-complexity`, `#research`
 
 ---
 
 <a id="item-5"></a>
-## [Next-gen AI models lead tech innovation](https://news.google.com/rss/articles/CBMiW0FVX3lxTE11WDR1MVpnYVBsQ2ZUNFQ3R0R3ZGVzbGljWDBwR2xBYjl6NkZFcUNqT2hhUnVQVlpMODVzOUw2SlE3a2hZekdaTGVOcmhCUEFBdlRrNHFETU9rVG8?oc=5) ⭐️ 9.0/10
+## [Hospital closures reduce mortality by redirecting patients](https://www.aeaweb.org/articles?id=10.1257/aer.20231366) ⭐️ 8.0/10
 
-Baidu AI Cloud introduces next-generation large models, marking a significant breakthrough in AI programming. This advancement could revolutionize software engineering and AI/ML, impacting industries reliant on intelligent automation. The new models feature advanced parameters and training data, enhancing capabilities in tasks like code generation and complex problem-solving.
+Hospital closures have led to a reduction in patient mortality by redirecting patients to better-equipped hospitals. This policy change has significant implications for public health, as it demonstrates how restructuring healthcare systems can improve patient outcomes. The study highlights that the effect varies by region, with rural areas potentially facing longer travel times for care.
 
-google\_news · Baidu AI Cloud · Dec 15, 16:04
+hackernews · brandonb · Dec 16, 00:03 · [Discussion](https://news.ycombinator.com/item?id=50912733)
 
-**Background**: Large language models \(LLMs\) are AI systems with billions of parameters, trained on vast datasets to simulate human-like thinking and creativity.
+**Background**: Hospital closures are a contentious issue in healthcare reform, often debated for their impact on access to care and patient outcomes. The study focuses on how shifts in hospital distribution can affect mortality rates.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9E%8B%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B">大型语言模型 - 维基百科，自由的百科全书</a></li>
-<li><a href="https://zhuanlan.zhihu.com/p/1966910184287863166">一文搞清楚大模型到底是什么？附国内外知名大模型及240余家大模型清单...</a></li>
-<li><a href="https://zhuanlan.zhihu.com/p/25166574399">什么是大模型？一文读懂大模型的基本概念/原理以及如何入门（含全套教...</a></li>
+**Discussion**: Community comments raise concerns about the impact on rural patients, the definition of &\#x27;better hospitals&\#x27;, and the potential for increased mortality due to delayed care.
 
-</ul>
-</details>
-
-**Tags**: `#AI`, `#Machine Learning`, `#Programming`, `#Innovation`, `#Technology`
+**Tags**: `#health policy`, `#hospital management`, `#patient care`, `#public health`, `#healthcare reform`
 
 ---
 
 <a id="item-6"></a>
-## [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) ⭐️ 8.0/10
+## [Huawei&\#x27;s AI Native Vision Reshapes Telecom Infrastructure](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbXI3cENRckZERUQtZDZVNnlaeTlORG5UVWR0UHN1SW9LemstWWp6VlZMaHpmS3FvWW9ibm1Ba2t3WldkLWRXQWhRZmdvZ1pKa0E?oc=5) ⭐️ 8.0/10
 
-A researcher has released an iOS zero-day exploit after failing to receive a response from Apple, prompting a discussion on best practices for handling such vulnerabilities. This event highlights the importance of timely communication between security researchers and companies like Apple to mitigate potential risks to users and the broader cybersecurity ecosystem. The researcher provided no follow-up after five months of no response from Apple, leading to the public disclosure of the exploit. This raises questions about the effectiveness of the vulnerability disclosure process.
+Huawei&\#x27;s Zhu Haopeng discusses how AI-native will reshape telecommunications infrastructure, emphasizing a fundamental transformation in how telecom systems are designed and operated. This shift is significant as it could lead to more efficient, intelligent, and adaptive telecom networks, potentially revolutionizing how services are delivered and managed in the industry. The AI-native approach involves integrating AI at every level of the infrastructure, from decision-making to task execution, which could enhance performance but also introduce new complexities.
 
-hackernews · edent · Dec 15, 16:03 · [Discussion](https://news.ycombinator.com/item?id=50906571)
+google\_news · 通信世界网 · Dec 16, 14:42
 
-**Background**: A zero-day exploit is a previously unknown software vulnerability that is exploited by attackers before the developers have had a chance to fix it. Companies like Apple often have specific procedures for reporting and addressing such vulnerabilities, but researchers may resort to public disclosure if they feel ignored.
+**Background**: AI-native architecture differs from traditional IT architecture by focusing on AI as the central core, with layers for infrastructure, models, agents, and data interaction, aiming to create systems that are inherently intelligent.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.rand.org/content/dam/rand/pubs/research_reports/RR1700/RR1751/RAND_RR1751.pdf">Zero Days , Thousands of Nights: The Life and Times of Zero - Day ...</a></li>
-<li><a href="https://hackernoon.com/why-zero-day-attacks-are-so-dangerous-and-how-to-stop-them">Why Zero - Day Attacks are so Dangerous and How to... | HackerNoon</a></li>
-<li><a href="https://seceon.com/how-to-handle-respond-to-zero-day-vulnerabilities/">How To Handle &amp; Respond to Zero Day Vulnerabilities | Seceon Inc.</a></li>
+<li>信通院魏凯等：AI原生，从“概念图景”到“现实生产力”_通信世界网</li>
 
 </ul>
 </details>
 
-**Discussion**: Community comments suggest that Apple should improve its response to vulnerability reports, while also questioning whether the researcher could have given more notice before going public. Some also speculate on the nature of the vulnerability and its potential impact.
-
-**Tags**: `#iOS security`, `#zero-day exploit`, `#cybersecurity`, `#Apple`, `#software engineering`
+**Tags**: `#AI`, `#telecommunications`, `#infrastructure`, `#Huawei`, `#innovation`
 
 ---
 
 <a id="item-7"></a>
-## [OpenPilot 1.0 Release](https://blog.comma.ai/openpilot1.0/) ⭐️ 8.0/10
+## [Tsinghua professor proposes &\#x27;agile governance&\#x27; for AI risks](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCX21KeUdtbDVuT1hwZ01jeTNac0R4eHM1c2lZRUpJdXBjQTdYbGdlVXE4TXJDQmdlOS01bTNOMFBYX2VaR3dfRw?oc=5) ⭐️ 8.0/10
 
-OpenPilot 1.0, a major version of the autonomous driving system by Comma.ai, has been released, generating significant community interest and discussion. This release is significant as it represents a major step forward in open-source autonomous driving technology, potentially impacting the industry and user experience. OpenPilot 1.0 includes improvements in lane centering, cruise control, and uses a neural network trained on over 10 million minutes of driving data.
+A Tsinghua University professor has proposed &\#x27;agile governance&\#x27; to address three major risks associated with AI, emphasizing adaptability and responsiveness. This approach is significant as it offers a flexible framework to manage the evolving challenges of AI, potentially influencing global AI governance practices. The &\#x27;agile governance&\#x27; model focuses on iterative decision-making and continuous risk assessment to ensure AI systems remain aligned with ethical and societal goals.
 
-hackernews · aghuang · Dec 15, 19:14 · [Discussion](https://news.ycombinator.com/item?id=50909348)
+google\_news · 智源社区 · Dec 16, 14:20
 
-**Background**: OpenPilot is an open-source autonomous driving system developed by Comma.ai, which integrates with aftermarket hardware to enhance vehicle safety and driving comfort.
+**Background**: AI governance is a critical area focusing on regulating and guiding AI development to minimize harm while maximizing benefits. It involves balancing innovation with ethical considerations.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Openpilot">openpilot - Wikipedia</a></li>
-<li><a href="https://grokipedia.com/page/Openpilot">openpilot</a></li>
-<li><a href="https://comma.ai/openpilot">openpilot — comma.ai</a></li>
+<li><a href="https://agilemania.com/what-is-agile-governance">What is Agile Governance : 4 Guiding Principles in Agile</a></li>
+<li><a href="https://www.larksuite.com/en_us/blog/agile-governance">Agile Governance : A Practical Framework for Modern Leaders</a></li>
+<li><a href="https://grokipedia.com/page/ai-risk-management">AI risk management</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community comments highlight both the potential benefits and concerns, including safety records, training data needs, and the system&\#x27;s potential as a driving coach.
-
-**Tags**: `#autonomous driving`, `#AI`, `#OpenPilot`, `#self-driving`, `#technology`
+**Tags**: `#AI governance`, `#risk management`, `#Tsinghua University`, `#agile governance`, `#AI ethics`
 
 ---
 
 <a id="item-8"></a>
-## [Google Launches Gemini Decision 2 AI Model](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) ⭐️ 8.0/10
+## [EU considers banning AI in personnel decisions](https://news.google.com/rss/articles/CBMif0FVX3lxTE5fTkJmaXdPUHRNaVlzTGNfZWRiSG84eDh1TU91V0dDeFBXZkNCMjBKUGRneUdPN3doTG81MGsxSm1fUWd1akRVUGJzWWxWN19NeVNybjg1MDhlbzBSRmxiRUtaUTBPbC1pU3pYQXFuTUhtdWhWVDVES1hzSUx2OTA?oc=5) ⭐️ 8.0/10
 
-Google has released Gemini Decision 2, a new AI model with improved performance in multimodal tasks compared to its predecessor. This release is significant in the AI field as it demonstrates Google&\#x27;s ongoing innovation in LLMs and multimodal AI, potentially influencing the competitive landscape. Gemini Decision 2 supports native text, image, audio, video, and PDF processing, and is faster than its predecessor while maintaining the same cost structure.
+The EU is considering a ban on AI systems making personnel decisions, requiring human oversight in such processes. This policy change is significant as it impacts how companies manage their workforce, potentially reshaping industry practices and the role of humans in decision-making. The ban would specifically target AI systems involved in employee performance evaluations, terminations, and other critical HR decisions, ensuring human intervention in high-stakes scenarios.
 
-hackernews · ravenical · Dec 15, 22:07 · [Discussion](https://news.ycombinator.com/item?id=50911482)
+google\_news · 新华网 · Dec 16, 07:08
 
-**Background**: Large language models \(LLMs\) are a type of machine learning model trained on vast amounts of text data for natural language processing tasks. Multimodal AI extends this capability to handle multiple types of data, such as text, images, and audio.
+**Background**: AI systems are increasingly used in HR for tasks like predicting employee turnover, optimizing workforce allocation, and making hiring decisions. However, concerns about bias and the dehumanization of the workplace have led to calls for regulation.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Gemini Decision 2: A frontier decision model - The Keyword</a></li>
-<li><a href="https://tldr.tech/blog/gemini-decision-2">Gemini Decision 2 - tldr.tech</a></li>
-<li><a href="https://en.wikipedia.org/wiki/LLMs">LLMs</a></li>
+<li><a href="https://news.qq.com/rain/a/20261215A0G37R00">报道：欧盟拟禁止AI直接解雇员工，重大雇佣决策必须由人类做出</a></li>
+<li><a href="https://www.thepaper.cn/newsDetail_forward_34712533">欧盟拟禁止AI裁人 人事决定权须留人手_未来2%_澎湃新闻-The Paper</a></li>
+<li><a href="https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_16_912703.shtml">欧盟提案：禁止企业仅凭AI进行解雇，裁员必须有人工审核</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community discussions highlight comparisons with other models, noting that while some open-weight models outperform Gemini Decision 2 on certain benchmarks, it significantly excels in video processing. Views range from admiration for Google&\#x27;s pace in AI innovation to concerns about determinism and reliability in LLMs.
-
-**Tags**: `#AI`, `#Machine Learning`, `#Google AI`, `#LLMs`, `#Model Comparison`
+**Tags**: `#AI`, `#EU policy`, `#workplace technology`
 
 ---
 
 <a id="item-9"></a>
-## [Fibmalloc: New Fastest General-Purpose Memory Allocator](https://github.com/rfgplk/fibmalloc) ⭐️ 8.0/10
+## [U.S. States Sue AI Giants Over High-Risk Model Development](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0Mmt1NThNMDJlM0FDS0lUUXFmbW1kLU5za3ViZW5qejJrdzU1Q3NFSm4xM3JZTVdoV3BUWng2WVNEX1d3TXNwM1NyWkpnN2hVUnhkLWVOYi1ZTDY1SWhDbw?oc=5) ⭐️ 8.0/10
 
-Fibmalloc has been introduced as a new, fast general-purpose memory allocator, designed for predictable, low-latency allocation in game engines, servers, and compute workers. This is significant because it offers potential high performance, which could impact various industries by improving memory management efficiency. Fibmalloc is designed to minimize fragmentation and optimize memory usage, though it may not fill memory as optimally as some other allocators.
+Four U.S. states are suing major AI companies like OpenAI, demanding a halt to the development of high-risk AI models due to safety concerns. This legal action highlights growing concerns about the potential risks of advanced AI technologies and could significantly influence AI development and regulation. The lawsuit focuses on the risks associated with high-risk AI models, which may include issues like bias, misuse, or unintended consequences.
 
-hackernews · rfgplk · Dec 15, 17:26 · [Discussion](https://news.ycombinator.com/item?id=50907779)
+google\_news · ThePaper.cn · Dec 16, 14:33
 
-**Background**: A memory allocator is a runtime component that manages memory allocation and deallocation for applications, influencing performance and efficiency. Fibmalloc is built on C++23 and aims to provide low-latency allocation.
+**Background**: High-risk AI models are advanced systems that could have a significant impact on society, such as autonomous weapons or facial recognition technology.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Allocator_%28C++%29">Allocator (C++) - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Memory_pool">Memory pool - Wikipedia</a></li>
-<li><a href="https://nhimg.org/glossary/memory-allocator/">What Is Memory Allocator? Definition &amp; Examples - nhimg.org</a></li>
+<li><a href="https://juejin.cn/post/7612909583687237695">#从 Demo 到生产：保 险 AI ...</a></li>
+<li><a href="https://help.apiyi.com/ai-deep-task-external-validation-design.html">别让 模 型 给自己打分：5 步设计 AI 深度任务的外部验证 - Apiyi.com Blog</a></li>
+<li><a href="https://blog.margrop.net/post/ai-platform-production-reference-architecture/">AI Platform 不 是 套个聊天框：我故意让 模 型 限流、Worker... | 魔都水滴</a></li>
 
 </ul>
 </details>
 
-**Discussion**: Community members discuss Fibmalloc&\#x27;s performance, comparing it to other allocators like TCMalloc and mimalloc, and suggest further benchmarks against allocators like rpmalloc.
-
-**Tags**: `#memory allocator`, `#performance`, `#C`, `#computing`, `#systems research`
+**Tags**: `#AI`, `#Legal`, `#OpenAI`, `#Technology`, `#Regulation`
 
 ---
